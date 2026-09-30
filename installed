@@ -119,6 +119,7 @@ steam
 stow
 swig
 tailscale
+tcpdump
 texlive-basic
 texlive-binextra
 texlive-context
@@ -146,6 +147,7 @@ w3m
 wfuzz
 wireshark-qt
 woff2-font-awesome
+wondershaper-git
 wordlists
 wxwidgets-gtk3
 xclip
