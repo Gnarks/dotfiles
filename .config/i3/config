@@ -51,6 +51,12 @@ exec --no-startup-id nm-applet
 # hides the mouse after 1 second
 exec --no-startup-id unclutter --timeout 1 --jitter 50 --ignore-scrolling --ignore-buttons 1,2,3,4,5,6,7 -b
 
+# disables the focus for chromium (internship switzerland thingy may remove later)
+for_window [class="Chromium"] move to workspace 9
+assign [class="Chromium"] 9
+no_focus [class="Chromium"]
+
+
 # press mod m to disable or enable mouse
 bindsym $mod+m exec xinput | grep 7 | grep floating &> /dev/null && xinput enable 7 || xinput disable 7
 
